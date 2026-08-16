@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홈 | 신재생에너지센터 ESG 리디자인 시안</title>
+<meta name="description" content="한국에너지공단 신재생에너지센터 ESG 정보 페이지 리디자인 시안입니다. 성과 지표와 ESG 활동, 지속가능경영보고서를 한 화면에서 확인할 수 있도록 재설계했습니다.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html">
+      <span class="logo-mark" aria-hidden="true">RE</span>
+      <span>신재생에너지센터 <em style="font-style:normal;color:#5C6B65;font-weight:500;">ESG</em></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="gnb">메뉴</button>
+    <nav class="gnb" id="gnb" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="index.html" aria-current="page">홈</a></li>
+        <li><a href="esg.html">ESG 소개</a></li>
+        <li><a href="reports.html">보고서 모음</a></li>
+        <li><a href="contact.html">문의</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <h1>재생에너지로 만든 변화를<br>숫자와 보고서로 확인하세요</h1>
+      <p>흩어져 있던 ESG 활동과 성과를 한 화면에 모았습니다. 지표에서 시작해 두 번의 클릭 안에 원문 보고서까지 도달할 수 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="reports.html">지속가능경영보고서 보기</a>
+        <a class="btn btn-ghost" href="esg.html">ESG 활동 살펴보기</a>
+      </div>
+    </div>
+  </div>
+
+  <section aria-labelledby="metrics-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="metrics-title">한눈에 보는 성과</h2>
+        <p>기존에는 공지사항과 자료실을 거쳐야 확인할 수 있던 값을 첫 화면으로 끌어올렸습니다.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card metric">
+          <p class="label">보급지원사업 설치</p>
+          <p class="value">4,182<span> 건</span></p>
+          <p class="desc">주택·건물·융복합 지원사업 합계</p>
+        </div>
+        <div class="card metric">
+          <p class="label">재생에너지 설비용량</p>
+          <p class="value">32.5<span> GW</span></p>
+          <p class="desc">태양광·풍력·수력 등 누적</p>
+        </div>
+        <div class="card metric">
+          <p class="label">온실가스 감축 기여</p>
+          <p class="value">1,240<span> 만tCO₂</span></p>
+          <p class="desc">보급 설비 기준 연간 환산</p>
+        </div>
+        <div class="card metric">
+          <p class="label">참여 지자체</p>
+          <p class="value">226<span> 곳</span></p>
+          <p class="desc">지역 협력 사업 기준</p>
+        </div>
+      </div>
+      <p class="note">지표 수치는 화면 구성을 확인하기 위한 예시 값입니다. 실제 서비스에서는 신재생에너지 보급통계와 연동해 자동 갱신합니다.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--green-light);" aria-labelledby="esg-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="esg-title">ESG 활동 요약</h2>
+        <p>환경·사회·지배구조 세 갈래로 나누어, 각 활동이 어떤 데이터로 뒷받침되는지 함께 보여줍니다.</p>
+      </div>
+      <div class="grid grid-3">
+        <a class="card card-link" href="esg.html#env">
+          <span class="tag">환경 · E</span>
+          <h3>재생에너지 보급과 설비 안전</h3>
+          <p>태양광·풍력 설비 보급 지원과 설치 이후 안전관리 점검 활동을 정리했습니다.</p>
+        </a>
+        <a class="card card-link" href="esg.html#social">
+          <span class="tag">사회 · S</span>
+          <h3>지역 상생과 인재 양성</h3>
+          <p>주민 참여형 사업, 에너지 취약계층 지원, 전문 인력 교육 과정을 소개합니다.</p>
+        </a>
+        <a class="card card-link" href="esg.html#gov">
+          <span class="tag">지배구조 · G</span>
+          <h3>투명한 운영과 정보 공개</h3>
+          <p>사업 심의 절차, 이해충돌 방지, 공공데이터 개방 현황을 공개합니다.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div>
+          <div class="section-head">
+            <h2 id="news-title">최신 소식</h2>
+            <p>공지·공고·보도자료를 한 목록으로 합쳤습니다.</p>
+          </div>
+          <ul class="news-list">
+            <li><a href="reports.html"><span>2025 지속가능경영보고서 공개</span><time datetime="2026-08-11">2026.08.11</time></a></li>
+            <li><a href="esg.html#social"><span>주민참여형 태양광 사업 성과 공유회 개최</span><time datetime="2026-08-04">2026.08.04</time></a></li>
+            <li><a href="esg.html#env"><span>하반기 설비 안전관리 점검 계획 안내</span><time datetime="2026-07-29">2026.07.29</time></a></li>
+          </ul>
+          <p class="note">목록에 표시된 제목과 날짜는 화면 구성을 확인하기 위한 예시입니다.</p>
+        </div>
+        <div class="card">
+          <span class="tag tag-accent">바로가기</span>
+          <h3>필요한 자료를 두 번의 클릭 안에</h3>
+          <p style="color:var(--muted);">보고서 모음에서 연도를 고르면 바로 원문을 내려받을 수 있습니다. 문의는 담당 부서를 먼저 확인한 뒤 남겨 주세요.</p>
+          <p style="display:flex;gap:var(--sp-2);flex-wrap:wrap;margin-top:var(--sp-3);">
+            <a class="btn btn-solid" href="reports.html">보고서 모음</a>
+            <a class="btn btn-outline" href="contact.html">문의하기</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <p style="color:#fff;font-weight:600;margin:0 0 8px;">신재생에너지센터 ESG 리디자인 시안</p>
+        <p style="margin:0;">실무 프로젝트 1 · ESG 기업 웹사이트 리디자인 · 심진우</p>
+      </div>
+      <nav aria-label="푸터 메뉴">
+        <ul style="list-style:none;margin:0;padding:0;display:flex;gap:24px;flex-wrap:wrap;">
+          <li><a href="index.html">홈</a></li>
+          <li><a href="esg.html">ESG 소개</a></li>
+          <li><a href="reports.html">보고서 모음</a></li>
+          <li><a href="contact.html">문의</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="disclaimer">본 사이트는 교육 과정의 리디자인 실습 결과물이며, 한국에너지공단 신재생에너지센터가 운영하는 공식 사이트가 아닙니다. 공식 정보는 <a href="https://www.knrec.or.kr/biz/main/main.do">knrec.or.kr</a>에서 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
